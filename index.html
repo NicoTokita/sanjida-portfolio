@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjida Islam Shuma — Medical Student &amp; Researcher</title>
+  <meta name="description" content="Portfolio of Sanjida Islam Shuma, an MBBS student and researcher at Mymensingh Medical College, Bangladesh." />
+  <meta property="og:title" content="Sanjida Islam Shuma — Medical Student &amp; Researcher" />
+  <meta property="og:description" content="MBBS student and researcher focused on clinical case reporting, research ethics, and community health." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Quicksand:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loading screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__name">Sanjida Islam Shuma</span>
+      <svg class="loader__doodle" viewBox="0 0 200 30" aria-hidden="true">
+        <path d="M4 18 Q 30 4, 60 16 T 120 14 T 196 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <svg class="loader__pulse" viewBox="0 0 200 40" aria-hidden="true">
+        <path d="M0 20 L30 20 L40 6 L50 34 L60 12 L70 28 L80 20 L200 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <div class="loader__spinner" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#hero">SIS</a>
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#volunteering">Volunteering</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="doodle doodle--star doodle--hero-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L23 15 L34 15 L25 22 L28 33 L20 26 L12 33 L15 22 L6 15 L17 15 Z"/></svg>
+      <svg class="doodle doodle--squiggle doodle--hero-b" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10 Q 12 2, 22 10 T 42 10 T 62 10 T 78 10"/></svg>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__handwritten reveal">medical student &amp; researcher</p>
+          <h1 class="hero__title reveal">Sanjida Islam Shuma</h1>
+          <p class="hero__lead reveal">
+            MBBS student at Mymensingh Medical College, Bangladesh — with a growing focus on
+            clinical case reporting, research ethics, and community health.
+          </p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#publications">View research</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+          <p class="hero__meta reveal">Based in Mymensingh, Bangladesh</p>
+        </div>
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="pulse-card">
+            <div class="pulse-card__label">currently</div>
+            <div class="pulse-card__value">MBBS · ongoing</div>
+            <div class="pulse-card__sub">Mymensingh Medical College</div>
+            <svg class="pulse-card__ecg" viewBox="0 0 320 80" preserveAspectRatio="none" aria-hidden="true">
+              <path class="ecg-track" d="M0 40 L60 40 L75 12 L90 68 L105 20 L120 60 L135 40 L320 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="pulse-card__chips">
+              <span>Clinical research</span>
+              <span>Case reporting</span>
+              <span>Community health</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about">
+        <span>scroll</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <svg class="flower flower--hero-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+
+      <svg class="flower flower--hero-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--pink)"/>
+        </g>
+      </svg>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="doodle doodle--paper doodle--about" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 6 L30 6 L34 10 L34 34 L6 34 Z M30 6 L30 10 L34 10"/></svg>
+      <svg class="flower flower--spin flower--about-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--about-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--pink)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">About</h2>
+          <p class="section__intro">A short introduction to who I am and what I care about.</p>
+        </div>
+        <div class="about__grid">
+          <div class="about__bio reveal">
+            <p>
+              I am an MBBS student at Mymensingh Medical College in Bangladesh, with a strong interest
+              in clinical research, medical writing, and community health. Alongside my clinical training,
+              I contribute to scientific communication — co-authoring a rare case report published on
+              Research Square and presenting case reports at national and regional conferences.
+            </p>
+            <p>
+              I have been recognised in literature review, research proposal, and clinical case competitions,
+              and I volunteer with organisations advancing cancer awareness and medical student engagement.
+              I value careful, ethical research and clear communication of clinical findings.
+            </p>
+          </div>
+          <ul class="about__facts reveal">
+            <li><span class="fact__label">Degree</span><span class="fact__value">MBBS (ongoing)</span></li>
+            <li><span class="fact__label">Institution</span><span class="fact__value">Mymensingh Medical College</span></li>
+            <li><span class="fact__label">Location</span><span class="fact__value">Mymensingh, Bangladesh</span></li>
+            <li><span class="fact__label">Languages</span><span class="fact__value">Bengali (native), English (B2)</span></li>
+                </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section section--alt">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="flower flower--spin flower--edu-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--rose)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--edu-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Education</h2>
+          <p class="section__intro">A timeline of my academic journey.</p>
+        </div>
+        <ol class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__dates">2024 — present</span>
+              <h3 class="timeline__title">Bachelor of Medicine, Bachelor of Surgery (MBBS)</h3>
+              <p class="timeline__org">Mymensingh Medical College, Mymensingh, Bangladesh</p>
+              <p class="timeline__detail">Ongoing · National classification 7</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__dates">2022 — 2023</span>
+              <h3 class="timeline__title">Higher Secondary Education (12th grade) — Science</h3>
+              <p class="timeline__org">Vasha Shaheed Abdul Jabbar Ansar VDP School and College, Gazipur</p>
+              <p class="timeline__detail">Final grade 5.00 / 5.00 · EQF level 4</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__dates">2019 — 2021</span>
+              <h3 class="timeline__title">Secondary School Education (10th grade) — Science</h3>
+              <p class="timeline__org">Vasha Shaheed Abdul Jabbar Ansar VDP School and College, Gazipur</p>
+              <p class="timeline__detail">Final grade 5.00 / 5.00 · EQF level 3</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__dates">2018</span>
+              <h3 class="timeline__title">Junior School Certificate (8th grade)</h3>
+              <p class="timeline__org">Vasha Shaheed Abdul Jabbar Ansar VDP School and College, Gazipur</p>
+              <p class="timeline__detail">Final grade 5.00 / 5.00 · EQF level 1</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__dates">2015</span>
+              <h3 class="timeline__title">Primary Education Completion (5th grade)</h3>
+              <p class="timeline__org">Vasha Shaheed Abdul Jabbar Ansar VDP School and College, Gazipur</p>
+              <p class="timeline__detail">Final grade 5.00 / 5.00</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="doodle doodle--star doodle--skills" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L23 15 L34 15 L25 22 L28 33 L20 26 L12 33 L15 22 L6 15 L17 15 Z"/></svg>
+      <svg class="doodle doodle--squiggle doodle--skills2" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10 Q 12 2, 22 10 T 42 10 T 62 10 T 78 10"/></svg>
+      <svg class="flower flower--spin flower--skills-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--skills-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--rose)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Skills</h2>
+          <p class="section__intro">Communication, leadership, and research capabilities I bring to my work.</p>
+        </div>
+        <div class="skills__groups">
+          <div class="skills__group reveal">
+            <h3 class="skills__group-title">Communication &amp; leadership</h3>
+            <ul class="tag-list">
+              <li>Public speaking</li>
+              <li>Debate</li>
+              <li>Recitation</li>
+              <li>Leadership</li>
+              <li>Teamwork</li>
+              <li>Capacity building</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3 class="skills__group-title">Research &amp; academic</h3>
+            <ul class="tag-list">
+              <li>Research ethics</li>
+              <li>Literature review</li>
+              <li>Case report writing</li>
+              <li>Scientific communication</li>
+              <li>Field investigation</li>
+              <li>Clinical case presentation</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3 class="skills__group-title">Languages</h3>
+            <ul class="tag-list">
+              <li>Bengali — native</li>
+              <li>English — B2 (independent user)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section section--alt">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="flower flower--spin flower--cert-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--rose)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--cert-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Certifications</h2>
+          <p class="section__intro">Courses and credentials I have completed.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__meta">14 Feb 2026 · Online</div>
+            <h3 class="card__title">Becoming an ethical researcher</h3>
+            <p class="card__org">The Open University (OpenLearn)</p>
+            <a class="card__link" href="https://drive.google.com/file/d/1mvGgjZ9MBj5AsG0MJhEQb2k6QThv76qf/view?usp=sharing" target="_blank" rel="noopener noreferrer">View certificate</a>
+          </article>
+          <article class="card reveal">
+            <div class="card__meta">16 Apr 2026</div>
+            <h3 class="card__title">Good Clinical Practice</h3>
+            <p class="card__org">NIDA Clinical Trials Network</p>
+            <a class="card__link" href="https://drive.google.com/file/d/1mpWobpyEwjyumASahvEIvyERkh5F6R_T/view?usp=sharing" target="_blank" rel="noopener noreferrer">View certificate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteering -->
+    <section id="volunteering" class="section">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="flower flower--spin flower--vol-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--vol-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--pink)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Volunteering</h2>
+          <p class="section__intro">Community and student organisations I contribute to.</p>
+        </div>
+        <div class="cards cards--three">
+          <article class="card reveal">
+            <div class="card__meta">Volunteer</div>
+            <h3 class="card__title">Golden Sunshine (Season 3)</h3>
+            <p class="card__org">Cancer Awareness Foundation of Bangladesh (CAFB)</p>
+            <a class="card__link" href="https://drive.google.com/file/d/1LxlMIodHDb4RJixZDzMVquoY0NamXNei/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View certificate</a>
+          </article>
+          <article class="card reveal">
+            <div class="card__meta">Field investigator</div>
+            <h3 class="card__title">Certificate of Appreciation</h3>
+            <p class="card__org">Bangladesh Medical Students' Society (BMSS)</p>
+            <a class="card__link" href="https://drive.google.com/file/d/1m3IwaJTkLlovzjXrzV__QocNmN0n7vb_/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View certificate</a>
+          </article>
+          <article class="card reveal">
+            <div class="card__meta">Organising committee</div>
+            <h3 class="card__title">NBHRC 2.0 (2026)</h3>
+            <p class="card__org">Bangladesh Society of Medicine (BSM)</p>
+            <a class="card__link" href="https://drive.google.com/file/d/10lXwV5fCsElR9waPGBhVaVFCZ4Ju_QRA/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View certificate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards" class="section section--alt">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="doodle doodle--paper doodle--awards" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 6 L30 6 L34 10 L34 34 L6 34 Z M30 6 L30 10 L34 10"/></svg>
+      <svg class="flower flower--spin flower--awards-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--gold-soft)" opacity="0.85" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--rose)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--awards-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Awards &amp; Achievements</h2>
+          <p class="section__intro">Recognition across research, presentation, and literary competitions.</p>
+        </div>
+        <ul class="awards">
+          <li class="awards__item reveal">
+            <span class="awards__date">16 Oct 2026</span>
+            <div class="awards__body">
+              <h3 class="awards__title">Second Runner-Up — NBHRC Quiz Competition</h3>
+              <p class="awards__org">National Biomedical and Health Research Con 2.0, Dhaka Medical College</p>
+              <a class="card__link" href="https://drive.google.com/file/d/1bvmxTjmfxWuiWcFCZBIp3LVSOh-2iclY/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View</a>
+            </div>
+          </li>
+          <li class="awards__item reveal">
+            <span class="awards__date">29 Aug 2026</span>
+            <div class="awards__body">
+              <h3 class="awards__title">Second Runner-Up — Clinical Case Presentation Competition, NGA '26</h3>
+              <p class="awards__org">Bangladesh Medical Students' Society (BMSS)</p>
+              <p class="awards__note">Case report: "Unmasking of Takayasu's Arteritis and Thrombophilia Causing Ischemic Stroke in a Young Male."</p>
+            </div>
+          </li>
+          <li class="awards__item reveal">
+            <span class="awards__date">7 Aug 2026</span>
+            <div class="awards__body">
+              <h3 class="awards__title">Champion — LitQuest National Literature Review Competition</h3>
+              <p class="awards__org">Cumilla Medical College Local Committee, BMSS</p>
+              <a class="card__link" href="https://drive.google.com/file/d/1SG31a973zAAH6nSW260KIXm6rIq-z5uc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View</a>
+            </div>
+          </li>
+          <li class="awards__item reveal">
+            <span class="awards__date">5 Jul 2026</span>
+            <div class="awards__body">
+              <h3 class="awards__title">3rd Place — Clinical Case Fair, Asia-Pacific Regional Meeting 2026</h3>
+              <p class="awards__org">International Federation of Medical Students' Associations (IFMSA)</p>
+              <a class="card__link" href="https://drive.google.com/file/d/1iOC26g1yBMqKeVeZWRQB3GlsyFySnrbN/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View</a>
+            </div>
+          </li>
+          <li class="awards__item reveal">
+            <span class="awards__date">19 Jun 2026</span>
+            <div class="awards__body">
+              <h3 class="awards__title">Champion — Research Proposal Presentation Competition</h3>
+              <p class="awards__org">National Scientific Conference on Population Development and SRHR 2026 — BMSS (SCORA &amp; SCORE)</p>
+              <a class="card__link" href="https://drive.google.com/file/d/1n-2n0hffUcNtqLb_1h6IB8hKrQUZWEco/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View</a>
+            </div>
+          </li>
+          <li class="awards__item reveal">
+            <span class="awards__date">26 Mar 2021</span>
+            <div class="awards__body">
+              <h3 class="awards__title">e-Genius</h3>
+              <p class="awards__org">e-Commerce Association of Bangladesh (e-CAB)</p>
+              <a class="card__link" href="https://drive.google.com/file/d/1_0bvN7XHn9DdwGqv9ogslYMHPIKNRcnc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View</a>
+            </div>
+          </li>
+          <li class="awards__item reveal">
+            <span class="awards__date">19 Sep 2019</span>
+            <div class="awards__body">
+              <h3 class="awards__title">3rd Position — School Essay Competition</h3>
+              <p class="awards__org">"Climate Change Adaptation and Sustainable Safe Water Management" — Bangladesh Water Partnership, EPRC, GARNET-SA &amp; Kaliakoir Education Office</p>
+              <a class="card__link" href="https://drive.google.com/file/d/1tiDZULPCTFSiluh1pv0EzG9yq9zPykjx/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="flower flower--spin flower--pub-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--pink)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--pub-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Publications</h2>
+          <p class="section__intro">Peer-reviewed and preprint research contributions.</p>
+        </div>
+        <article class="pub reveal">
+          <div class="pub__year">2026</div>
+          <div class="pub__body">
+            <h3 class="pub__title">Concurrent Factor XI and Factor XII Deficiency with Suspected Diminished Factor XIII Activity in a Young Bangladeshi Male: A Rare Case Report</h3>
+            <p class="pub__authors">
+              Md. Nazmul Hasan, Dr. Iftekhar Ahmed Sakib, Fardin Shariar,
+              <strong>Sanjida Islam Shuma</strong>, Erfat Jahan Lubna, Sudeshna Paul Tultul
+            </p>
+            <p class="pub__venue">Research Square (preprint)</p>
+            <a class="btn btn--primary btn--sm" href="https://www.researchsquare.com/article/rs-10056350/v1" target="_blank" rel="noopener noreferrer">Read paper</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--alt">
+      <div class="section-bg" aria-hidden="true"></div>
+      <svg class="doodle doodle--star doodle--contact" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L23 15 L34 15 L25 22 L28 33 L20 26 L12 33 L15 22 L6 15 L17 15 Z"/></svg>
+      <svg class="flower flower--spin flower--contact-tr" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--rose-soft)" opacity="0.9" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+        </g>
+      </svg>
+      <svg class="flower flower--spin flower--contact-bl" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.55" transform="rotate(288 50 50)"/>
+          <circle cx="50" cy="50" r="9" fill="var(--pink)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Contact</h2>
+          <p class="section__intro">I am happy to connect for research, collaboration, or academic discussion.</p>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__row">
+              <span class="contact__label">Email</span>
+              <a href="mailto:shumaaislam10@gmail.com">shumaaislam10@gmail.com</a>
+            </div>
+            <div class="contact__row">
+              <span class="contact__label">Study</span>
+              <span>Mymensingh, Bangladesh</span>
+            </div>
+            <div class="contact__row">
+              <span class="contact__label">Permanent</span>
+              <span>Natore, Bangladesh</span>
+            </div>
+          </div>
+          <form class="contact__form reveal" id="contact-form" action="mailto:shumaaislam10@gmail.com" method="post" enctype="text/plain">
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              <span>Your email</span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="flower flower--footer-l" viewBox="0 0 100 100" aria-hidden="true">
+      <g>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(0 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(72 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(144 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(216 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--pink-soft)" transform="rotate(288 50 50)"/>
+        <circle cx="50" cy="50" r="9" fill="var(--gold)"/>
+      </g>
+    </svg>
+    <svg class="flower flower--footer-r" viewBox="0 0 100 100" aria-hidden="true">
+      <g>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(0 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(72 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(144 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(216 50 50)"/>
+        <ellipse cx="50" cy="26" rx="11" ry="20" fill="var(--lilac)" opacity="0.5" transform="rotate(288 50 50)"/>
+        <circle cx="50" cy="50" r="9" fill="var(--pink)"/>
+      </g>
+    </svg>
+    <div class="container footer__inner">
+      <p>Made with care.</p>
+      <a href="#hero" class="footer__top">Back to top</a>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    <svg class="btt__ring" viewBox="0 0 46 46" aria-hidden="true">
+      <circle cx="23" cy="23" r="20" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+      <circle class="btt__progress" cx="23" cy="23" r="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" transform="rotate(-90 23 23)" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+    </svg>
+    <svg class="btt__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
