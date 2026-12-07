@@ -222,18 +222,4 @@
   updateTimelineLine();
   updateParallax();
 
-  // ---------- Contact form (mailto fallback) ----------
-  const form = document.getElementById("contact-form");
-  if (form) {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const data = new FormData(form);
-      const name = (data.get("name") || "").toString().trim();
-      const email = (data.get("email") || "").toString().trim();
-      const message = (data.get("message") || "").toString().trim();
-      const subject = encodeURIComponent("Portfolio contact from " + name);
-      const body = encodeURIComponent("From: " + name + " <" + email + ">\n\n" + message);
-      window.location.href = "mailto:shumaaislam10@gmail.com?subject=" + subject + "&body=" + body;
-    });
-  }
 })();
